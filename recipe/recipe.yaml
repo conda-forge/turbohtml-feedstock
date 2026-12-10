@@ -16,7 +16,7 @@ source:
   sha256: 2d098eb40fceaa7db0e1b32bdf816d08b693d20c75cea2a0eb97adc0179148b0
 
 build:
-  number: 0
+  number: 1
   script:
     # can't --check-build-dependencies because of PyPI/conda-forge impedence
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check
