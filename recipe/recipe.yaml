@@ -3,6 +3,7 @@ schema_version: 1
 
 context:
   version: "1.18.2"
+  ninja_min: "1.13.2"
   meson_min: "1.12.1"
   meson_python_min: "0.22.1"
   python_sbom_min: "0.2"
@@ -38,6 +39,7 @@ requirements:
       then:
         - meson >=${{ meson_min }}
         - meson-python >=${{ meson_python_min }}
+        - ninja >=${{ ninja_min }}
         - pip
         - python
         - python-sbom >=${{ python_sbom_min }}
@@ -45,6 +47,7 @@ requirements:
   host:
     - meson >=${{ meson_min }}
     - meson-python >=${{ meson_python_min }}
+    - ninja >=${{ ninja_min }}
     - pip
     - python
     - python-sbom >=${{ python_sbom_min }}
