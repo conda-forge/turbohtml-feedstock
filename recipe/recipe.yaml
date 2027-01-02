@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.19.0"
+  version: "1.20.0"
   ninja_min: "1.13.2"
   meson_min: "1.12.1"
   meson_python_min: "0.22.1"
@@ -15,7 +15,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/t/turbohtml/turbohtml-${{ version }}.tar.gz
-  sha256: 66eeb554479abd0c824ee2b7fea134c10f421ea4534927cd07c366198df021c6
+  sha256: 252554ed1f2040e682360156f4928d47be6c9a4bd4893eed64e10b6a56c8c5bd
 
 build:
   number: 0
